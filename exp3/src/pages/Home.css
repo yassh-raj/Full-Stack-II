@@ -1,0 +1,85 @@
+.home-page {
+  min-height: calc(100svh - 72px);
+  padding: clamp(56px, 10vw, 120px) clamp(24px, 8vw, 96px);
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #f0f4f8 0%, #ffffff 55%, #e6fffa 100%);
+  text-align: left;
+}
+
+.home-intro {
+  max-width: 720px;
+}
+
+.home-eyebrow {
+  margin-bottom: 18px;
+  color: #0f766e;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.home-intro h1 {
+  max-width: 650px;
+  margin: 0 0 20px;
+  color: #102a43;
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.02;
+  letter-spacing: -1px;
+  font-weight: 800;
+}
+
+.home-copy {
+  max-width: 540px;
+  color: #486581;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 34px;
+}
+
+.home-primary,
+.home-secondary {
+  padding: 13px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.home-primary {
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.home-secondary {
+  border: 1px solid #bcccdc;
+  color: #102a43;
+  background: rgba(255, 255, 255, 0.65);
+}
+
+.home-highlight {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 44px;
+  margin-top: clamp(80px, 15vw, 170px);
+  padding-top: 20px;
+  border-top: 1px solid #bcccdc;
+}
+
+.home-highlight div {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #486581;
+  font-size: 14px;
+}
+
+.home-highlight strong {
+  color: #0f766e;
+  font-size: 12px;
+}
